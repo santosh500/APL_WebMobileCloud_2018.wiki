@@ -10,3 +10,13 @@
 <li>Registration ability for users to register for the desired class</li>
 </ul>
 <br>
+<h3>Configuration</h3>
+<ul>
+<li>HTML</li>
+<li>JavaScript</li>
+<li>CSS</li>
+<li>BootStrap</li>
+</ul>
+<br>
+<h3>Demo (Input/Output)</h3>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo1.png"/>
