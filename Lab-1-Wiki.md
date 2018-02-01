@@ -25,7 +25,7 @@
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo2.png"/>
 <p><b>Course Selection Page: User Output 1</b> This is the output of the Course Selection Page for Masters/Fall/Computer Scienc</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo3.png"/>
-<p><b>Course Selection Page: User Output 1 cont./b> This is continuation of the output of the Course Selection Page for Masters/Fall/Computer Science </p>
+<p><b>Course Selection Page: User Output 1 cont.</b> This is continuation of the output of the Course Selection Page for Masters/Fall/Computer Science </p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo4.png"/>
 <p><b>Course Selection Page: User Output 2</b> This is the output of the Course Selection Page for Masters/Fall/Law</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo5.png"/>
@@ -34,3 +34,18 @@
 <p><b>Registration Page: Input</b> This is the Registration Page with Input</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo7.png"/>
 <p><b>Registration Page:Output</b> This is the Registration Page Output. Shows the seats filled and seats available changed</p>
+<br>
+<h3>Implementation</h3>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
+<p><b>Producing the display for the Course Selection page</b> This code snippet shows that javascript that alters the html elements by using the getElementById for the HTML tags. This is executed by a <a> link in HTML based on input.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code2.PNG"/>
+<p><b>Producing the display for the Course Registration Page</b> This code snippet shows that javascript that alters the html elements by using the getElementById for the HTML tags for Course Registration Page. This is executed by a button in HTML based on input.</p>
+<br>
+<h3>Deployment</h3>
+<p>The code was executed in Webstorm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
+<br>
+<h3>Limitations</h3>
+<p>I feel if jQuery or AngularJS was used it would have allowed some of the features to be more dynamic. Other than that, it was good.</p>
+<br>
+<h3>References</h3>
+<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab.</p>
