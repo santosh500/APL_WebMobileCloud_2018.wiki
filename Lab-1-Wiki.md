@@ -7,7 +7,6 @@
 <h3>Features</h3>
 <ul>
 <li>User selection for classes based on Education level, semester, and the degree (Computer Science and Law)</li>
-<li>Displays </li>
 <li>Registration ability for users to register for the desired class</li>
 </ul>
 <br>
