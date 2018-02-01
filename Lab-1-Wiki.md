@@ -29,7 +29,8 @@
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo4.png"/>
 <p><b>Course Selection Page: User Output 2</b> This is the output of the Course Selection Page for Masters/Fall/Law</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo5.png"/>
-<p><b>Registration Page</b> This is the Registration Page without Input</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo5.png"/>
-<p><b>Registration Page</b> This is the Registration Page without Input</p>
-
+<p><b>Registration Page: General</b> This is the Registration Page without Input</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo6.png"/>
+<p><b>Registration Page: Input</b> This is the Registration Page with Input</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo7.png"/>
+<p><b>Registration Page:Output</b> This is the Registration Page Output. Shows the seats filled and seats available changed</p>
