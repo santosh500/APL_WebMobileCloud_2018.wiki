@@ -47,5 +47,11 @@
 <h3>Limitations</h3>
 <p>I feel if jQuery or AngularJS was used it would have allowed some of the features to be more dynamic. Other than that, it was good.</p>
 <br>
+<h3>Links</h3>
+<ul>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab1/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab1/Documentation/images">Documentation</a></li>
+</ul>
+<br>
 <h3>References</h3>
-<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab.</p>
+<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
