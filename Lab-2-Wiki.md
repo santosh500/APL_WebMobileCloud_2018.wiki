@@ -1,4 +1,4 @@
-<h5>Lab 2</h5>
+<h1>Lab 2</h1>
 <hr>
 <h3>Author</h3>
 <p>by Paul Charles</p>
