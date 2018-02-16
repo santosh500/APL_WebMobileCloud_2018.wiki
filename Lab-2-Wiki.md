@@ -38,10 +38,16 @@
 <p><b>News Page: Output 2</b> This is the second output of the News page for the search "philadelphia eagles".</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1RegisterPagec.PNG"/>
 <p><b>News Page: Source search</b> This is the search result for source: BBC news</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/img/Problem1RegisterPaged.PNG"/>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1RegisterPaged.PNG"/>
 <p><b>News Page: Source search 2</b> This is the second search result for source: BBC news</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo7.png"/>
-<p><b>Registration Page:Output</b> This is the Registration Page Output. Shows the seats filled and seats available changed</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem2board.PNG"/>
+<p><b>Tic-Tac-Toe: Board</b> This is the empty board of the game</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem2Play.PNG"/>
+<p><b>Tic-Tac-Toe: Play</b> This is the users playing the game.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem2Stale.PNG"/>
+<p><b>Tic-Tac-Toe: Tie</b> This is the game when it is a tie.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem2Win.PNG"/>
+<p><b>Tic-Tac-Toe: Win</b> This is a user winning the game.</p>
 <br>
 <h3>Implementation</h3>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
