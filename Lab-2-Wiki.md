@@ -86,3 +86,4 @@ $("#regBtn").click(function(){
 <br>
 <h3>References</h3>
 <p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. This included carousel for bootstrap, html and js elements, as well as AngularJS features. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
+<p><b>BBC News API: </b>I referred to BBC API to help finish the lab. This also included documentation. General link is <a href="https://newsapi.org/s/bbc-news-api">https://newsapi.org/s/bbc-news-api</a></p>
