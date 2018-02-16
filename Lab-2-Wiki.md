@@ -26,18 +26,20 @@
 </ul>
 <br>
 <h3>Demo (Input/Output)</h3>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo1.png"/>
-<p><b>Course Selection Page</b> This is a general version of the Course Selection page without user input.</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo2.png"/>
-<p><b>Course Selection Page: User Output 1</b> This is the output of the Course Selection Page for Masters/Fall/Computer Scienc</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo3.png"/>
-<p><b>Course Selection Page: User Output 1 cont.</b> This is continuation of the output of the Course Selection Page for Masters/Fall/Computer Science </p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo4.png"/>
-<p><b>Course Selection Page: User Output 2</b> This is the output of the Course Selection Page for Masters/Fall/Law</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo5.png"/>
-<p><b>Registration Page: General</b> This is the Registration Page without Input</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo6.png"/>
-<p><b>Registration Page: Input</b> This is the Registration Page with Input</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1RegisterPage.PNG"/>
+<p><b>Registration Page</b> This is the filled registration page. It goes to the next page.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1LoginPage.PNG"/>
+<p><b>Login Page</b> Can be utilized using username: santosh1000 and password: password</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1BBCPage.PNG"/>
+<p><b>News Page (blank)</b> This is a blank News Page</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1RegisterPagea.PNG"/>
+<p><b>News Page: Output</b> This is the output of the News page for the search "philadelphia eagles".</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1RegisterPageb.PNG"/>
+<p><b>News Page: Output 2</b> This is the second output of the News page for the search "philadelphia eagles".</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab2/Documentation/img/Problem1RegisterPagec.PNG"/>
+<p><b>News Page: Source search</b> This is the search result for source: BBC news</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/img/Problem1RegisterPaged.PNG"/>
+<p><b>News Page: Source search 2</b> This is the second search result for source: BBC news</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/photo7.png"/>
 <p><b>Registration Page:Output</b> This is the Registration Page Output. Shows the seats filled and seats available changed</p>
 <br>
