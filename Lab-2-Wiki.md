@@ -50,22 +50,39 @@
 <p><b>Tic-Tac-Toe: Win</b> This is a user winning the game.</p>
 <br>
 <h3>Implementation</h3>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code1.PNG"/>
-<p><b>Producing the display for the Course Selection page</b> This code snippet shows that javascript that alters the html elements by using the getElementById for the HTML tags. This is executed by a <a> link in HTML based on input.</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab1/Documentation/images/code2.PNG"/>
-<p><b>Producing the display for the Course Registration Page</b> This code snippet shows that javascript that alters the html elements by using the getElementById for the HTML tags for Course Registration Page. This is executed by a button in HTML based on input.</p>
+<code>
+$("#regBtn").click(function(){
+                var username = $('#uname').val()
+                var password = $('#pass').val();
+                var name = $('#name').val()
+                var email = $('#email').val();
+                var number = $('#number').val();
+                if(username=="" || password=="" || name=="" || email=="" || number=="")
+                {
+                    $("#warning").html('<h3>Please fill in all fields</h3>');
+                    console.log("failure");
+                }
+                else
+                {
+                    console.log("success");
+                    window.location='login.html'
+                }
+            });
+</code>
+<p><b>Example of Angular JS</b> This code snippet shows that JS that takes the input values for registration.</p>
+
 <br>
 <h3>Deployment</h3>
 <p>The code was executed in Webstorm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
 <br>
 <h3>Limitations</h3>
-<p>I feel if jQuery or AngularJS was used it would have allowed some of the features to be more dynamic. Other than that, it was good.</p>
+<p>This was good experience, it could have helped to use more angular and to use different folders and pages than using it as one.</p>
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab1/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab1/Documentation/images">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab2/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab2/Documentation/images">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
+<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. This included carousel for bootstrap, html and js elements, as well as AngularJS features. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
