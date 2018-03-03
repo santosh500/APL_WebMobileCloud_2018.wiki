@@ -35,7 +35,7 @@
 <p><b>Book Edited Webpage</b> This shows me editing Game of Thrones author to 'Fred Flinstone'.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/IC7/Documentation/EditPageDatabase.PNG"/>
 <p><b>Book Edited: Database</b> This shows the book edited to the database for 'Fred Flinstone' for Game of Thrones.</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/IC7/Documentation/EditPage.PNG"/>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/IC7/Documentation/DeleteWebpage.PNG"/>
 <p><b>Book Deleted: Webpage</b> This shows the book 'Harry Potter' deleted to the webpage.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/IC7/Documentation/DeleteDatabase.PNG"/>
 <p><b>Book Deleted: Database</b> This shows the book 'Harry Potter' deleted to the database.</p>
