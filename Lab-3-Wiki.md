@@ -95,11 +95,11 @@ var myJSON = JSON.stringify(tweets);
 <br>
 <h3>References</h3>
 <p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. This included carousel for bootstrap, html and js elements, as well as AngularJS features. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
-https://github.com/FriesFlorian/ViralVideos
 <p><b>YouTube Data API Source Code (parts of this code was used in my assignment, a reference is made in my source code)</b>For the YouTube Data feature, this was source code used in this was from an online resource. I utilized that in my YouTube page. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console. <a href="https://github.com/FriesFlorian/ViralVideos">https://github.com/FriesFlorian/ViralVideos</a></p>
 <p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
 <p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
 <p>**API was enabled in settings on Google Developers Console. </p>
 <p><b>Lecture 6 Source Code for D3: </b>I referred to Lecture 6 Source Code Use Case to integrate the D3 to the JSON from the Twitter friends.</p>
+<p><b>Twitter Developer Console: </b>Twitter API was used to implement this and I got my credentials from this. <a href="https://developer.twitter.com/en/apply/user">https://developer.twitter.com/en/apply/user</a></p>
 <br>
 <
