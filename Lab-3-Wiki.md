@@ -101,5 +101,7 @@ var myJSON = JSON.stringify(tweets);
 <p>**API was enabled in settings on Google Developers Console. </p>
 <p><b>Lecture 6 Source Code for D3: </b>I referred to Lecture 6 Source Code Use Case to integrate the D3 to the JSON from the Twitter friends.</p>
 <p><b>Twitter Developer Console: </b>Twitter API was used to implement this and I got my credentials from this. <a href="https://developer.twitter.com/en/apply/user">https://developer.twitter.com/en/apply/user</a></p>
+<p><b>Twitter NPM Package: </b>Twitter NPM Package was used to query and obtain information for the RESTful Service. <a href="https://www.npmjs.com/package/twitter">https://www.npmjs.com/package/twitter</a></p>
+
 <br>
 <
