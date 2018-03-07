@@ -26,7 +26,7 @@
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab3/Documentation/Problem1a.PNG"/>
 <p><b>YouTube Page</b> This is the a general page for the YouTube.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab3/Documentation/Problem1b.PNG"/>
-<p><b>YouTube Page: Output</b> This shows when I look up the word: "PlayStation".</p>
+<p><b>YouTube Page: Output</b> This shows when I look up the word: "PlayStation". Since API's were used throughout the Lab, a lot of code was reused from other online resources (See References). </p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab3/Documentation/Problem2a.PNG"/>
 <p><b>Twitter Friends Output</b> This shows the result when I execute the Twitter friends for the user "realDonaldTrump"</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab3/Documentation/Problem2b.PNG"/>
@@ -35,6 +35,7 @@
 <p><b>Twitter Friends: D3</b> This shows the Twitter Freinds for "realDonaldTrump" which was inputted from the JSON. <b>I used the source code from Lecture 6 to do this</b>.</p>
 <br>
 <h3>Implementation</h3>
+<p>This shows how I impleted the YouTube. I used a library, which is shown in the references below</p>
 <code>
 <!--This shows how I impleted the YouTube. I used a library, which is shown in the references below-->
 <span class="notranslate"><p><b>Please enter a word to YouTube</b></p></span>
@@ -58,21 +59,47 @@
     </div>
 </div>
 </code>
-<p><b>Example of Angular JS</b> This code snippet shows that JS that takes the input values for registration.</p>
+<br>
+<p>This shows how I did the Twitter friend extraction</p>
+<code>
+var myJSON = JSON.stringify(tweets);
+        var obj = JSON.parse(myJSON);
+        var mainVal = obj.users;
+        mainArray = mainVal;
+        module.exports.myArray = mainArray;
+        for(i=0; i<mainVal.length; i++)
+        {
+            console.log(mainVal[i].screen_name);
+            var server=http.createServer(function(req,res){
+                res.writeHead(mainVal[i].screen_name, {'Content-Type': 'text/html'});
+                var myReadStream = fs.createReadStream(_dirname + '/index.html', 'utf8');
+                myReadStream.pipe(res);
+            });
 
+        }
+</code>
 <br>
 <h3>Deployment</h3>
-<p>The code was executed in Webstorm to create the code. The code was then added to Github and committed. The code was then pushed to my Github account. The code was in the Source folder, and the images and documentation was in the Documentation folder.</p>
+<p>The code was executed in Webstorm to create the code. I then committed the code to GitHub. I impletmented the code on my GitHub online. The code was is currently in the Source folder. All images and documenation is in the Documentation folder.</p>
 <br>
 <h3>Limitations</h3>
-<p>This was good experience, it could have helped to use more angular and to use different folders and pages than using it as one.</p>
+<li>This could have been easier to implement the D3 Library for Node. Because of that, I had to split it in two parts and to manually move the JSON code to the Lecture 6 Source code for D3.js.</li>
+<li>Node JS isn't very easy to add third party libraries</li>
+<li>YouTube is hard to implement video customization</li>
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab2/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab2/Documentation/images">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab3/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab3/Documentation/images">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
 <p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. This included carousel for bootstrap, html and js elements, as well as AngularJS features. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
-<p><b>BBC News API: </b>I referred to BBC API to help finish the lab. This also included documentation. General link is <a href="https://newsapi.org/s/bbc-news-api">https://newsapi.org/s/bbc-news-api</a></p>
+https://github.com/FriesFlorian/ViralVideos
+<p><b>YouTube Data API Source Code (parts of this code was used in my assignment, a reference is made in my source code)</b>For the YouTube Data feature, this was source code used in this was from an online resource. I utilized that in my YouTube page. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console. <a href="https://github.com/FriesFlorian/ViralVideos">https://github.com/FriesFlorian/ViralVideos</a></p>
+<p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
+<p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
+<p>**API was enabled in settings on Google Developers Console. </p>
+<p><b>Lecture 6 Source Code for D3: </b>I referred to Lecture 6 Source Code Use Case to integrate the D3 to the JSON from the Twitter friends.</p>
+<br>
+<
