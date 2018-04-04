@@ -28,7 +28,7 @@
 </ul>
 <br>
 <h3>Demo (Input/Output)</h3>
-<img width: "75px" height: "150" src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab4/Documentation/img/SignUp.PNG"/>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab4/Documentation/img/SignUp.PNG" width="42" height="90" >
 <p><b>Sign-Up Page</b> This is the Sign-Up page for the implementation.</p>
 
 <br>
