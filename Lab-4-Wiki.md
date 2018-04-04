@@ -1,4 +1,4 @@
-<h1>Lab 4</h1>
+<h1>Android Lab 1</h1>
 <hr>
 <h3>Author</h3>
 <p>by Paul Charles</p>
@@ -28,7 +28,7 @@
 </ul>
 <br>
 <h3>Demo (Input/Output)</h3>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab4/Documentation/img/SignUp.PNG" width="42" height="90" >
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab4/Documentation/img/SignUp.PNG" width="100" height="200" >
 <p><b>Sign-Up Page</b> This is the Sign-Up page for the implementation.</p>
 
 <br>
