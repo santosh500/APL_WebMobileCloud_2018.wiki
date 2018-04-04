@@ -44,9 +44,11 @@
 <p><b>Home Page</b> This shows the Home Page, it also shows my first name in the welcome title.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab4/Documentation/img/HelpPage.PNG" width="250" height="500" >
 <p><b>Help Page</b> This shows the Help Page, it just shows generic information for help.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab4/Documentation/img/SettingsPage.PNG" width="250" height="500" >
+<p><b>Settings Page</b> This shows the Settings Page, it just shows generic information for settings.</p>
 <br>
 <h3>Implementation</h3>
-<p>This shows how I impleted the YouTube. I used a library, which is shown in the references below</p>
+<p>This shows how I implemented the Google Part. I used a library, which is shown in the references below</p>
 <code>
 <!--This shows how I impleted the YouTube. I used a library, which is shown in the references below-->
 <span class="notranslate"><p><b>Please enter a word to YouTube</b></p></span>
