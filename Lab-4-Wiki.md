@@ -48,49 +48,39 @@
 <p><b>Settings Page</b> This shows the Settings Page, it just shows generic information for settings.</p>
 <br>
 <h3>Implementation</h3>
-<p>This shows how I implemented the Google Part. I used a library, which is shown in the references below</p>
+<p>This shows how I implemented the Google Sign In part. I used the Android documentation on Google.com. I used a library, which is shown in the references below: https://developers.google.com/identity/sign-in/android/</p>
 <code>
-<!--This shows how I impleted the YouTube. I used a library, which is shown in the references below-->
-<span class="notranslate"><p><b>Please enter a word to YouTube</b></p></span>
-    <!--****THIS CODE IS TAKEN AND REFERENCED FROM: https://www.w3schools.com/howto/howto_google_translate.asp-->
+GoogleSignInOptions gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
+                .requestEmail()
+                .build();
 
-    <div class="input">
-        <span class="notranslate">Enter word: </span><input class="form-control  input-sm" id="word" ng-model="word.option"></input>
-        <br/><br/>
-    </div>
-</div>
-
-   <br><br>
-    <span class="notranslate"><p><b>Click the button "Search YouTube" to see the top-trending YouTube video</b></p></span>
-<div>
-    <div>
-        <form action="#">
-            <span class="notranslate">
-          <input type="submit" value="Search YouTube" class="btn btn-danger">&nbsp&nbsp&nbsp&nbsp<img id="ytImage" src="youtube.jpg"/></span>
-        </form>
-        <div id="results"></div>
-    </div>
-</div>
+        mGoogleApiClient = new GoogleApiClient.Builder(this)
+                .enableAutoManage(this /* FragmentActivity */,this)
+                .addApi(Auth.GOOGLE_SIGN_IN_API, gso)
+                .build();
 </code>
 <br>
-<p>This shows how I did the Twitter friend extraction</p>
+<p>This shows how I demonstrated the sign out feature</p>
 <code>
-var myJSON = JSON.stringify(tweets);
-        var obj = JSON.parse(myJSON);
-        var mainVal = obj.users;
-        mainArray = mainVal;
-        module.exports.myArray = mainArray;
-        for(i=0; i<mainVal.length; i++)
-        {
-            console.log(mainVal[i].screen_name);
-            var server=http.createServer(function(req,res){
-                res.writeHead(mainVal[i].screen_name, {'Content-Type': 'text/html'});
-                var myReadStream = fs.createReadStream(_dirname + '/index.html', 'utf8');
-                myReadStream.pipe(res);
-            });
+Auth.GoogleSignInApi.signOut(mGoogleApiClient).setResultCallback(
+                new ResultCallback<Status>() {
+                    @Override
+                    public void onResult(Status status) {
 
-        }
+                    }
+                });
 </code>
+<br>
+<p>This shows how I demonstrated login page for intents, and using putExtra to transfer text.</p>
+<code>
+Intent loginPage = new Intent(RegisterPage.this, Login.class);
+        loginPage.putExtra("username",username.getText().toString());
+        loginPage.putExtra("password",password.getText().toString());
+        loginPage.putExtra("firstname",firstName.getText().toString());
+        loginPage.putExtra("lastname",lastName.getText().toString());
+        startActivity(loginPage);
+</code>
+
 <br>
 <h3>Deployment</h3>
 <p>The code was executed in Webstorm to create the code. I then committed the code to GitHub. I impletmented the code on my GitHub online. The code was is currently in the Source folder. All images and documenation is in the Documentation folder.</p>
@@ -107,8 +97,8 @@ var myJSON = JSON.stringify(tweets);
 </ul>
 <br>
 <h3>References</h3>
-<p><b>W3Schools: </b>I referred to W3 Schools for help and references to complete my lab. This included carousel for bootstrap, html and js elements, as well as AngularJS features. General link is <a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
-<p><b>YouTube Data API Source Code (parts of this code was used in my assignment, a reference is made in my source code)</b>For the YouTube Data feature, this was source code used in this was from an online resource. I utilized that in my YouTube page. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console. <a href="https://github.com/FriesFlorian/ViralVideos">https://github.com/FriesFlorian/ViralVideos</a></p>
+<p><b>Android Sign-In Documentation: </b>I referred to Android Sign-In Documentation on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
+<p><b></b>For the YouTube Data feature, this was source code used in this was from an online resource. I utilized that in my YouTube page. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console. <a href="https://github.com/FriesFlorian/ViralVideos">https://github.com/FriesFlorian/ViralVideos</a></p>
 <p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
 <p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
 <p>**API was enabled in settings on Google Developers Console. </p>
