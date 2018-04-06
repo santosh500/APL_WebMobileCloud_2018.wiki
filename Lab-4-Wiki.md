@@ -92,7 +92,7 @@ Intent loginPage = new Intent(RegisterPage.this, Login.class);
 <h3>Links</h3>
 <ul>
 <li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Documentation/images">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Documentation/img">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
