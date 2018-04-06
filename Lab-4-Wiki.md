@@ -86,9 +86,8 @@ Intent loginPage = new Intent(RegisterPage.this, Login.class);
 <p>The code was executed in Webstorm to create the code. I then committed the code to GitHub. I impletmented the code on my GitHub online. The code was is currently in the Source folder. All images and documenation is in the Documentation folder.</p>
 <br>
 <h3>Limitations</h3>
-<li>This could have been easier to implement the D3 Library for Node. Because of that, I had to split it in two parts and to manually move the JSON code to the Lecture 6 Source code for D3.js.</li>
-<li>Node JS isn't very easy to add third party libraries</li>
-<li>YouTube is hard to implement video customization</li>
+<li>Utilizing Android Studio was a tedious process. Also the SDK would throw errors because of inconsistencies across versions.</li>
+<li>Understanding layouts was hard.</li>
 <br>
 <h3>Links</h3>
 <ul>
