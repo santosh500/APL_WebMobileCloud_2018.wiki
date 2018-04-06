@@ -12,8 +12,8 @@
 <li>Manual Sign-Up Feature</li>
 <li>Google Sign-In/Sign-Out Feature</li>
 <li>Index Page</li>
-<li>Home Page<</li>
-<li>Settings Page<</li>
+<li>Home Page</li>
+<li>Settings Page</li>
 <li>Help Page<</li>
 </ul>
 <br>
