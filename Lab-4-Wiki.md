@@ -83,7 +83,7 @@ Intent loginPage = new Intent(RegisterPage.this, Login.class);
 
 <br>
 <h3>Deployment</h3>
-<p>The code was executed in Webstorm to create the code. I then committed the code to GitHub. I impletmented the code on my GitHub online. The code was is currently in the Source folder. All images and documenation is in the Documentation folder.</p>
+<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
 <br>
 <h3>Limitations</h3>
 <li>Utilizing Android Studio was a tedious process. Also the SDK would throw errors because of inconsistencies across versions.</li>
@@ -91,19 +91,14 @@ Intent loginPage = new Intent(RegisterPage.this, Login.class);
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab3/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab3/Documentation/images">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Documentation/images">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
 <p><b>Android Sign-In Documentation: </b>I referred to Android Sign-In Documentation on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
-<p><b></b>For the YouTube Data feature, this was source code used in this was from an online resource. I utilized that in my YouTube page. It was assumed that "top-trending" was a sign of highest view count.Therefore view count was used as the parameter.  A YouTube Data API key was obtained from the Google Developers console. <a href="https://github.com/FriesFlorian/ViralVideos">https://github.com/FriesFlorian/ViralVideos</a></p>
-<p><b>Credentials (API Key) for YouTube Mashup Application</b></p>
-<p>API Key: AIzaSyAI_byjzhHQ3cXcpe70aXDjNVNgl1CCe-k</p>
-<p>**API was enabled in settings on Google Developers Console. </p>
-<p><b>Lecture 6 Source Code for D3: </b>I referred to Lecture 6 Source Code Use Case to integrate the D3 to the JSON from the Twitter friends.</p>
-<p><b>Twitter Developer Console: </b>Twitter API was used to implement this and I got my credentials from this. <a href="https://developer.twitter.com/en/apply/user">https://developer.twitter.com/en/apply/user</a></p>
-<p><b>Twitter NPM Package: </b>Twitter NPM Package was used to query and obtain information for the RESTful Service. <a href="https://www.npmjs.com/package/twitter">https://www.npmjs.com/package/twitter</a></p>
-
+<p><b>My Previous Lab 4 from ASE</b> I used code from a previous lab that I did for Advanced Software Engineering course last semester (Fall 2017). <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki">https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki</a></p>
+<p><b>XML and Design Integration for buttons and text input</b> Code derived for XML and View Design integration was from this video series. <a href="https://www.youtube.com/watch?v=oVlOXPKV-JU">https://www.youtube.com/watch?v=oVlOXPKV-JU</a></p>
+<p><b>Custom Listview help Video</b> Code derived for Custom ListView integration was from this video series. <a href="https://www.youtube.com/watch?v=_YF6ocdPaBg">https://www.youtube.com/watch?v=_YF6ocdPaBg</a></p>
 <br>
 <
