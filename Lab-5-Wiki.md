@@ -90,7 +90,7 @@ Android Device may not contain features and sensors to do either the acceleromet
 </ul>
 <br>
 <h3>References</h3>
-<p><b>Google MobileVision: </b>I referred to Google Mobile Vision Documentation as well as the Face API. Documentation is on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
+<p><b>Google MobileVision: </b>I referred to Google Mobile Vision Documentation as well as the Face API. Documentation is on the Google web page. <a href="https://developers.google.com/vision/">https://developers.google.com/vision/</a></p>
 
 
 
