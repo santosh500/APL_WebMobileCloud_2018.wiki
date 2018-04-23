@@ -26,18 +26,18 @@
 <br>
 <h3>Demo (Input/Output)</h3>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab5/Documentation/photoView.jpeg" width="250" height="500" >
-<p><b>Sign-In Page</b> This is the Sign-In page for the implementation.</p>
+<p><b>Photo Viewer Page:</b> This shows the photo viewer page and the input photo has the annotated dots around the face it detected.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab5/Documentation/PhotoViewResults.jpeg" width="250" height="500" >
-<p><b>Sign-Up Page</b> This is the Sign-Up page for the implementation. I signed up as Paul Charles for first and last name. I also used username "santosh" and password "password". As a result, it takes this information from the Sign-Up class to the Sign-In class using Intent.</p>
+<p><b>Photo Results Page:</b> This shows the results. As can be noted, it contains the probability for smile, left eye open, and right eye open.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab5/Documentation/FaceTracker.jpeg" width="250" height="500" >
-<p><b>Sign-In Fail Page</b> This shows a failed sign-in when using the correct username: "santosh", but the wrong password: "pass".</p>
+<p><b>Video Viewer:</b> As can be noted, this shows live video and the results. The results show probability for smile, left eye open, and right eye open.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab5/Documentation/StepTracker1.jpeg" width="250" height="500" >
-<p><b>Sign-In Google A</b> This shows me logging into the app using the Google Auth 2.0 sign in.</p>
-<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab5/Documentation/StepTracker1.jpeg" width="250" height="500" >
-
+<p><b>Step Tracker 1:</b> This shows the step tracker when i take one step after clicking "Start".</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab5/Documentation/StepTracker2.jpeg" width="250" height="500" >
+<p><b>Step Tracker 2:</b> This shows the step tracker after walking down the hall.</p>
 <br>
 <h3>Implementation</h3>
-<p>There was a GitHub and code that was available from Google that I used to complete the lab. As a result, I used that GitHub and link in order to write the Lab. Most of the code in my labs was from that API available from Google. I modified it to allow for statistics for the API <a href="https://github.com/googlesamples/android-vision/tree/master/visionSamples">https://github.com/googlesamples/android-vision/tree/master/visionSamples</a>. As a result, the majority of the code in my application came from the GitHub project that was available for the Mobile vision API For the step tracker, I implemented it and used it with the Accelerometer sensor. </p>
+<p>There was a GitHub and code that was available from Google that I used to complete the lab (see references). As a result, I used that GitHub and link in order to write the Lab. Most of the code in my labs was from that API available from Google. I modified it to allow for statistics for the API <a href="https://github.com/googlesamples/android-vision/tree/master/visionSamples">https://github.com/googlesamples/android-vision/tree/master/visionSamples</a>. As a result, the majority of the code in my application came from the GitHub project that was available for the Mobile vision API For the step tracker, I implemented it and used it with the Accelerometer sensor. </p>
 <code>
 GoogleSignInOptions gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
                 .requestEmail()
@@ -72,23 +72,25 @@ Intent loginPage = new Intent(RegisterPage.this, Login.class);
 
 <br>
 <h3>Deployment</h3>
-<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
+<p>I wrote my code in Android Studio. I used the samples available in the GitHub (see references) for Google MobileVision. This contained the Google Face API. 
+I also used the sensor features from the Android application.
+I then imported my libraries and set my layouts. I then deployed my code in GitHub. 
+Android Studio is where I did most of my execution for Android development in this Lab.
+I then deployed the application onto my own Android device.</p>
 <br>
 <h3>Limitations</h3>
-<li>Utilizing Android Studio was a tedious process. Also the SDK would throw errors because of inconsistencies across versions.</li>
-<li>Understanding layouts was hard.</li>
+<li>
+Android Device may not contain features and sensors to do either the accelerometer for the step tracker or the MobileVision features.</li>
+<li>The Android MobileVision was too much to deploy and implement. Had to use the template that the MobileVion link recommended (see references).</li>
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Documentation/img">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab5/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab5/Documentation/img">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>Android Sign-In Documentation: </b>I referred to Android Sign-In Documentation on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
-<p><b>My Previous Lab 4 from ASE</b> I used code from a previous lab that I did for Advanced Software Engineering course last semester (Fall 2017). <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki">https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki</a></p>
-<p><b>XML and Design Integration for buttons and text input</b> Code derived for XML and View Design integration was from this video series. <a href="https://www.youtube.com/watch?v=oVlOXPKV-JU">https://www.youtube.com/watch?v=oVlOXPKV-JU</a></p>
-<p><b>Custom Listview help Video</b> Code derived for Custom ListView integration was from this video series. <a href="https://www.youtube.com/watch?v=_YF6ocdPaBg">https://www.youtube.com/watch?v=_YF6ocdPaBg</a></p>
-<p><b>Google Developers Sign In Code for (GitHub Resource)</b> GitHub reference I used to help with the Google Sign-in. <a href="https://github.com/googlesamples/google-services/blob/master/android/signin/app/src/main/java/com/google/samples/quickstart/signin/SignInActivity.java#L51-L55">https://github.com/googlesamples/google-services/blob/master/android/signin/app/src/main/java/com/google/samples/quickstart/signin/SignInActivity.java#L51-L55</a></p>
-<br>
+<p><b>Google MobileVision: </b>I referred to Google Mobile Vision Documentation as well as the Face API. Documentation is on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
+
+
 
