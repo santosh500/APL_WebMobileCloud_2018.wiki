@@ -81,7 +81,7 @@ I then deployed the application onto my own Android device.</p>
 <h3>Limitations</h3>
 <li>
 Android Device may not contain features and sensors to do either the accelerometer for the step tracker or the MobileVision features.</li>
-<li>The Android MobileVision was too much to deploy and implement. Had to use the template that the MobileVion link recommended (see references).</li>
+<li>The Android MobileVision was too much to deploy and implement. Had to use the template that the MobileVision link recommended (see references).</li>
 <br>
 <h3>Links</h3>
 <ul>
@@ -91,6 +91,6 @@ Android Device may not contain features and sensors to do either the acceleromet
 <br>
 <h3>References</h3>
 <p><b>Google MobileVision: </b>I referred to Google Mobile Vision Documentation as well as the Face API. Documentation is on the Google web page. <a href="https://developers.google.com/vision/">https://developers.google.com/vision/</a></p>
-
+<p><b>Step Counter Pedometer Resource: </b>I referred to this resource in order to do the Step Counter. <a href="http://www.gadgetsaint.com/android/create-pedometer-step-counter-android/amp/">http://www.gadgetsaint.com/android/create-pedometer-step-counter-android/amp/</a></p>
 
 
