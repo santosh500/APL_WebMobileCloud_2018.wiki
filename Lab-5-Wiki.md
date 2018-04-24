@@ -128,7 +128,7 @@ smileView = (TextView)  findViewById(R.id.textView);
 I also used the sensor features from the Android application.
 I then imported my libraries and set my layouts. I then deployed my code in GitHub. 
 Android Studio is where I did most of my execution for Android development in this Lab.
-I then deployed the application onto my own Android device.</p>
+I then deployed the application onto my own Android device. I also deployed three different applications one for the image display (photo viewer), one for the bonus part of live video, and another application for step tracker. In the source coude they are designated as: PhotoViewer, VideoViewer, and StepCounter. Again, templates and APIs were mainly used and are noted in the references below.</p>
 <br>
 <h3>Limitations</h3>
 <li>
@@ -145,5 +145,6 @@ Android Device may not contain features and sensors to do either the acceleromet
 <p><b>Google MobileVision: </b>I referred to Google Mobile Vision Documentation as well as the Face API. Documentation is on the Google web page. <a href="https://developers.google.com/vision/">https://developers.google.com/vision/</a></p>
 <p><b>Step Counter Pedometer Resource: </b>I referred to this resource in order to do the Step Counter. <a href="http://www.gadgetsaint.com/android/create-pedometer-step-counter-android/amp/">http://www.gadgetsaint.com/android/create-pedometer-step-counter-android/amp/</a></p>
 <p><b>Google MobileVision GitHub App Template: </b>I referred to the templates in this GitHub in order to complete the Lab. A majority of the code for the apps came from these templates.<a href="https://github.com/googlesamples/android-vision/tree/master/visionSamples">https://github.com/googlesamples/android-vision/tree/master/visionSamples</a></p>
+<p><b>Google MobileVision Detect Tutorial: </b>I referred to this website and associated projects in order to complete the Lab. A majority of the code for the apps came from these templates.<a href="https://developers.google.com/vision/android/detect-faces-tutorial">https://developers.google.com/vision/android/detect-faces-tutorial</a></p>
 
 
