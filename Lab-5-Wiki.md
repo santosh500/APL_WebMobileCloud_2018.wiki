@@ -86,7 +86,7 @@ Android Device may not contain features and sensors to do either the acceleromet
 <h3>Links</h3>
 <ul>
 <li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab5/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab5/Documentation/img">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab5/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
