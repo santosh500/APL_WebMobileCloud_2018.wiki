@@ -1,4 +1,4 @@
-<h1>Android Lab 2</h1>
+<h1>Android Lab 3</h1>
 <hr>
 <h3>Author</h3>
 <p>by Paul Charles</p>
