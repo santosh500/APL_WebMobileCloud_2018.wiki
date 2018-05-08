@@ -22,10 +22,11 @@
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/IC7/Source/MEAN_Stack_App">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/MobileICP7/Source/SampleCalendarApp">Source Code</a></li>
 <li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/MobileICP7/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
-<p><b>W3Schools: </b><a href="https://www.w3schools.com/">https://www.w3schools.com/</a></p>
-<p><b>MongoDB: </b><a href="https://www.mongodb.com/cloud/atlas/lp/general?jmp=search&utm_source=google&utm_campaign=Americas-US-MongoDB-to-Atlas-Brand-Alpha&utm_keyword=mongodb&utm_device=c&utm_network=g&utm_medium=cpc&utm_creative=248596149315&utm_matchtype=e&_bt=248596149315&_bk=mongodb&_bm=e&_bn=g&gclid=CjwKCAiArOnUBRBJEiwAX0rG_e1B4XqAfOM2ayunZKYDLUZ6ZJO_AG2jMFWawF0cFUivsHVuDNtxuxoC2jYQAvD_BwE">https://www.mongodb.com/cloud/atlas/lp/general?jmp=search&utm_source=google&utm_campaign=Americas-US-MongoDB-to-Atlas-Brand-Alpha&utm_keyword=mongodb&utm_device=c&utm_network=g&utm_medium=cpc&utm_creative=248596149315&utm_matchtype=e&_bt=248596149315&_bk=mongodb&_bm=e&_bn=g&gclid=CjwKCAiArOnUBRBJEiwAX0rG_e1B4XqAfOM2ayunZKYDLUZ6ZJO_AG2jMFWawF0cFUivsHVuDNtxuxoC2jYQAvD_BwE</a></p>
+<p><b>Android-Examples.com: </b>I referred to this tutorial, as well as incorporated this code and practices in my in-class problem for CalendarView.<b>I reused this code</b>. <a href="https://www.android-examples.com/get-selected-date-from-calendarview-in-android/">https://www.android-examples.com/get-selected-date-from-calendarview-in-android/</a><p>
+<p><b>Mobile Lecture 7 Source Code (DeepLearning_Lesson7_SouceCode): </b>I referred to Mobile Lecture 7 Source code [SampleCalendar] to learn how DNQ and Reinformcement Learning is utilized. <b>I reused this code</b>.
+<p>
