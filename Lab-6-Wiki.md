@@ -1,0 +1,95 @@
+<h1>Android Lab 2</h1>
+<hr>
+<h3>Author</h3>
+<p>by Paul Charles</p>
+<br>
+<h3>Objective</h3>
+<p>Learn Android Basics as well as Google Auth 2.0 Sign In.</p>
+<br>
+<h3>Features</h3>
+<ul>
+<li>Sign-In Feature</li>
+<li>Manual Sign-Up Feature</li>
+<li>Google Sign-In/Sign-Out Feature</li>
+<li>Index Page</li>
+<li>Home Page</li>
+<li>Settings Page</li>
+<li>Help Page<</li>
+</ul>
+<br>
+<h3>Configuration</h3>
+<ul>
+<li>Google Sign-In Auth 2.0</li>
+<li>Different layouts (Relative, Constraint)</li>
+<li>Android Nougat</li>
+<li>Android Internet Access</li>
+<li>Google Play Services: play-services-maps:10.2.4</li>
+<li>Google Auth Services: play-services-auth:10.2.4</li>
+</ul>
+<br>
+<h3>Demo (Input/Output)</h3>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020133.png" width="250" height="500" >
+<p><b>General Page</b> This shows a general page of the application.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020455.png" width="250" height="500" >
+<p><b>Record Feature</b> This shows the recording of the definition for an example "Python".</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
+<p><b>Display Definition</b> This shows the definition of what the user speaks by displaying it on the screen using Speech to Text.</p>
+<img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
+<p><b>Speak Definition</b> This shows the defintion of what the user speaks back to the user.</p>
+
+<h3>Implementation</h3>
+<p>This shows how I implemented the Google Sign In part. I used the Android documentation on Google.com. I used a library, which is shown in the references below: https://developers.google.com/identity/sign-in/android/</p>
+<code>
+GoogleSignInOptions gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
+                .requestEmail()
+                .build();
+
+        mGoogleApiClient = new GoogleApiClient.Builder(this)
+                .enableAutoManage(this /* FragmentActivity */,this)
+                .addApi(Auth.GOOGLE_SIGN_IN_API, gso)
+                .build();
+</code>
+<br>
+<p>This shows how I demonstrated the sign out feature</p>
+<code>
+Auth.GoogleSignInApi.signOut(mGoogleApiClient).setResultCallback(
+                new ResultCallback<Status>() {
+                    @Override
+                    public void onResult(Status status) {
+
+                    }
+                });
+</code>
+<br>
+<p>This shows how I demonstrated login page for intents, and using putExtra to transfer text.</p>
+<code>
+Intent loginPage = new Intent(RegisterPage.this, Login.class);
+        loginPage.putExtra("username",username.getText().toString());
+        loginPage.putExtra("password",password.getText().toString());
+        loginPage.putExtra("firstname",firstName.getText().toString());
+        loginPage.putExtra("lastname",lastName.getText().toString());
+        startActivity(loginPage);
+</code>
+
+<br>
+<h3>Deployment</h3>
+<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
+<br>
+<h3>Limitations</h3>
+<li>Utilizing Android Studio was a tedious process. Also the SDK would throw errors because of inconsistencies across versions.</li>
+<li>Understanding layouts was hard.</li>
+<br>
+<h3>Links</h3>
+<ul>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Documentation/img">Documentation</a></li>
+</ul>
+<br>
+<h3>References</h3>
+<p><b>Android Sign-In Documentation: </b>I referred to Android Sign-In Documentation on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
+<p><b>My Previous Lab 4 from ASE</b> I used code from a previous lab that I did for Advanced Software Engineering course last semester (Fall 2017). <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki">https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki</a></p>
+<p><b>XML and Design Integration for buttons and text input</b> Code derived for XML and View Design integration was from this video series. <a href="https://www.youtube.com/watch?v=oVlOXPKV-JU">https://www.youtube.com/watch?v=oVlOXPKV-JU</a></p>
+<p><b>Custom Listview help Video</b> Code derived for Custom ListView integration was from this video series. <a href="https://www.youtube.com/watch?v=_YF6ocdPaBg">https://www.youtube.com/watch?v=_YF6ocdPaBg</a></p>
+<p><b>Google Developers Sign In Code for (GitHub Resource)</b> GitHub reference I used to help with the Google Sign-in. <a href="https://github.com/googlesamples/google-services/blob/master/android/signin/app/src/main/java/com/google/samples/quickstart/signin/SignInActivity.java#L51-L55">https://github.com/googlesamples/google-services/blob/master/android/signin/app/src/main/java/com/google/samples/quickstart/signin/SignInActivity.java#L51-L55</a></p>
+<br>
+
