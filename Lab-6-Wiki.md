@@ -20,7 +20,7 @@
 <ul>
 <li>import android.database.Cursor</li>
 <li>import android.speech.RecognizerIntent</li>
-<li>import android.speech.tts.TextToSpeech<li>
+<li>import android.speech.tts.TextToSpeech</li>
 <li>import android.database.sqlite.SQLiteDatabase</li>
 <li>Different layouts (Relative, Constraint)</li>
 <li>Android Internet Access Permission</li>
@@ -34,7 +34,7 @@
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
 <p><b>Display Definition</b> This displays the definition of what the user recorded by displaying it on the screen using Speech to Text.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
-<p><b>Speak Definition</b> This shows the defintion of what the user recorded, being spoken back to the user using Text To Speech, after cliking the "DEFINITION" button.</p>
+<p><b>Speak Definition</b> This shows the definition of what the user recorded, being spoken back to the user using Text To Speech, after clicking the "DEFINITION" button.</p>
 
 <h3>Implementation</h3>
 <p>RecognizerIntent (SpeechToText) code for user to record the course definition</p>
