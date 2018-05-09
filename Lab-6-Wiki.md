@@ -30,11 +30,11 @@
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020133.png" width="250" height="500" >
 <p><b>General Page</b> This shows a general page of the application.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020455.png" width="250" height="500" >
-<p><b>Record Feature</b> This shows the recording of the definition for an example "Python".</p>
+<p><b>Record Feature</b> This shows the recording of the definition for an example "Python" using SpeechToText feature called RecognizerIntent. I recording the first sentence from the <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python Wikipedia page</a></p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
-<p><b>Display Definition</b> This shows the definition of what the user speaks by displaying it on the screen using Speech to Text.</p>
+<p><b>Display Definition</b> This displays the definition of what the user recorded by displaying it on the screen using Speech to Text.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
-<p><b>Speak Definition</b> This shows the defintion of what the user recorded, being spoken back to the user.</p>
+<p><b>Speak Definition</b> This shows the defintion of what the user recorded, being spoken back to the user using Text To Speech.</p>
 
 <h3>Implementation</h3>
 <p>This shows how I implemented the Google Sign In part. I used the Android documentation on Google.com. I used a library, which is shown in the references below: https://developers.google.com/identity/sign-in/android/</p>
