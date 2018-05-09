@@ -9,19 +9,21 @@
 <h3>Features</h3>
 <ul>
 <li>Interactive Course dictionary application</li>
-<li>Application has four courses: Python, Deep Learning, 
+<li>Application has four courses: Python, Deep Learning, Android Programming, and Web</li>
+<li>User records definition of the course and can hear the definition.</li>
+<li>User can also re-record the definition</li>
 <li>Speech interaction functionality using Speech to text</li>
 <li>Store definition in SQLite database</li>
 </ul>
 <br>
 <h3>Configuration</h3>
 <ul>
-<li>Google Sign-In Auth 2.0</li>
+<li>import android.database.Cursor</li>
+<li>import android.speech.RecognizerIntent</li>
+<li>import android.speech.tts.TextToSpeech<li>
+<li>import android.database.sqlite.SQLiteDatabase</li>
 <li>Different layouts (Relative, Constraint)</li>
-<li>Android Nougat</li>
-<li>Android Internet Access</li>
-<li>Google Play Services: play-services-maps:10.2.4</li>
-<li>Google Auth Services: play-services-auth:10.2.4</li>
+<li>Android Internet Access Permission</li>
 </ul>
 <br>
 <h3>Demo (Input/Output)</h3>
@@ -32,7 +34,7 @@
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
 <p><b>Display Definition</b> This shows the definition of what the user speaks by displaying it on the screen using Speech to Text.</p>
 <img src="https://github.com/santosh500/APL_WebMobileCloud_2018/blob/master/Lab6/Documentation/Screenshot_20180508-020311.png" width="250" height="500" >
-<p><b>Speak Definition</b> This shows the defintion of what the user speaks back to the user.</p>
+<p><b>Speak Definition</b> This shows the defintion of what the user recorded, being spoken back to the user.</p>
 
 <h3>Implementation</h3>
 <p>This shows how I implemented the Google Sign In part. I used the Android documentation on Google.com. I used a library, which is shown in the references below: https://developers.google.com/identity/sign-in/android/</p>
