@@ -123,6 +123,8 @@ public void searchDatabase(int number)
 <h3>References</h3>
 <p><b>SpeechToText Documentation: </b>I referred to TextToSpeech/SpeechToText. <a href="https://developer.android.com/reference/android/speech/RecognizerIntent">https://developer.android.com/reference/android/speech/RecognizerIntent</a></p>
 <p><b>Android SQLite Documentation: </b>I referred to Android SQLite Documentation on the website.<a href="https://developer.android.com/reference/android/database/sqlite/package-summary">https://developer.android.com/reference/android/database/sqlite/package-summary</a></p>
+<p><b>Recognizer Intent Setup and Reference: </b>I referred to this website on how to setup Recognizer Intent.<a href="https://stackoverflow.com/questions/41124290/android-action-recognize-speech-intent-never-finishes-after-long-speech">https://stackoverflow.com/questions/41124290/android-action-recognize-speech-intent-never-finishes-after-long-speech</a></p>
+
 <p><b>Android Lecture 5 and 6 Source Code for </b> I reused code and concepts from the Lecture 5 (SQLite) and Lecture 6 (Speech/Text) source code that was provided for the In-Class and Use case.</p>
 <br>
 
