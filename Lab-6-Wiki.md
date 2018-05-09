@@ -4,7 +4,7 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Objective</h3>
-<p>Learn Advanced Android features including TextToSpeech/SpeechToText and SQLite.</p>
+<p>Learn and implement advanced Android features including TextToSpeech/SpeechToText and SQLite.</p>
 <br>
 <h3>Features</h3>
 <ul>
@@ -121,10 +121,10 @@ public void searchDatabase(int number)
 </ul>
 <br>
 <h3>References</h3>
-<p><b>Android Sign-In Documentation: </b>I referred to Android Sign-In Documentation on the Google web page. <a href="https://developers.google.com/identity/sign-in/android/">https://developers.google.com/identity/sign-in/android/</a></p>
-<p><b>My Previous Lab 4 from ASE</b> I used code from a previous lab that I did for Advanced Software Engineering course last semester (Fall 2017). <a href="https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki">https://github.com/santosh500/CS5551_PaulCharles_labassignments/wiki/Lab-4-Wiki</a></p>
+<p><b>SpeechToText Documentation: </b>I referred to TextToSpeech/SpeechToText. <a href="https://developer.android.com/reference/android/speech/RecognizerIntent">https://developer.android.com/reference/android/speech/RecognizerIntent</a></p>
+<p><b>Android SQLite Documentation: </b>I referred to Android SQLite Documentation on the website.<a href="https://developer.android.com/reference/android/database/sqlite/package-summary">https://developer.android.com/reference/android/database/sqlite/package-summary</a></p>
+<p><b>Android Lecture 5 and 6 Source Code for </b> I reused code and concepts from the Lecture 5 (SQLite) and Lecture 6 (Speech/Text) source code that was provided for the In-Class and Use case.</p>
 <p><b>XML and Design Integration for buttons and text input</b> Code derived for XML and View Design integration was from this video series. <a href="https://www.youtube.com/watch?v=oVlOXPKV-JU">https://www.youtube.com/watch?v=oVlOXPKV-JU</a></p>
-<p><b>Custom Listview help Video</b> Code derived for Custom ListView integration was from this video series. <a href="https://www.youtube.com/watch?v=_YF6ocdPaBg">https://www.youtube.com/watch?v=_YF6ocdPaBg</a></p>
-<p><b>Google Developers Sign In Code for (GitHub Resource)</b> GitHub reference I used to help with the Google Sign-in. <a href="https://github.com/googlesamples/google-services/blob/master/android/signin/app/src/main/java/com/google/samples/quickstart/signin/SignInActivity.java#L51-L55">https://github.com/googlesamples/google-services/blob/master/android/signin/app/src/main/java/com/google/samples/quickstart/signin/SignInActivity.java#L51-L55</a></p>
+
 <br>
 
