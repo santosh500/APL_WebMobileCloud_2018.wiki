@@ -37,27 +37,74 @@
 <p><b>Speak Definition</b> This shows the defintion of what the user recorded, being spoken back to the user using Text To Speech, after cliking the "DEFINITION" button.</p>
 
 <h3>Implementation</h3>
-<p>This shows how I implemented the Android  part. I used the Android documentation on Google.com. I used a library, which is shown in the references below: https://developers.google.com/identity/sign-in/android/</p>
+<p>RecognizerIntent (SpeechToText) code for user to record the course definition</p>
 <code>
-GoogleSignInOptions gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
-                .requestEmail()
-                .build();
+public void startVoiceInput() {
+        Intent intent = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+        intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+        intent.putExtra(RecognizerIntent.EXTRA_LANGUAGE, Locale.getDefault());
+        intent.putExtra(RecognizerIntent.EXTRA_PROMPT, "Hi");
+        try {
+            startActivityForResult(intent, REQ_CODE_SPEECH_INPUT);
+        } catch (ActivityNotFoundException a) {
 
-        mGoogleApiClient = new GoogleApiClient.Builder(this)
-                .enableAutoManage(this /* FragmentActivity */,this)
-                .addApi(Auth.GOOGLE_SIGN_IN_API, gso)
-                .build();
+        }
+    }
 </code>
 <br>
-<p>This shows how I demonstrated the sign out feature</p>
+<p>This shows how the database is created.</p>
 <code>
-Auth.GoogleSignInApi.signOut(mGoogleApiClient).setResultCallback(
-                new ResultCallback<Status>() {
-                    @Override
-                    public void onResult(Status status) {
+public void onCreate(SQLiteDatabase db) {
 
-                    }
-                });
+        //fill this method to create the database table
+        // use the constants provided above
+
+        db.execSQL(SQL_CREATE_ENTRIES);
+    }
+</code>
+<br>
+<p>This shows how an entry is updated. This was used more than create, since it is only the course definitions that need change so they have to be updated.</p>
+<code>
+public void update(int id, String name, String category){
+
+        ContentValues values = new ContentValues();
+        values.put(COLUMN_NAME, name);
+        values.put(COLUMN_TEXT, category);
+
+        // Get rowid to update that row
+        String whereClause = COLUMN_ID + " = ?";
+        String[] args = { String.valueOf(id) };
+
+        SQLiteDatabase db = getReadableDatabase();
+        int count = db.update(
+                TABLE_NAME,
+                values,
+                whereClause,
+                args);
+    }
+
+</code>
+<br>
+<p>This shows how the application searches for the proper definition in the database for corresponding word. It passes in a parameter, which i called as "number" in the function.</p>
+<code>
+public void searchDatabase(int number)
+    {
+        Cursor cursor = sqlLiteDB.retrieve();
+
+
+        if (cursor.moveToFirst()) {
+            do {
+                if(cursor.getInt(0)==number)
+                {
+                    toSpeech.speak(cursor.getString(1),TextToSpeech.QUEUE_FLUSH,null);
+                }
+
+
+                Log.i("MainString",cursor.getInt(0) + ", " + cursor.getString(1) + ", " + cursor.getString(2));
+
+            }while (cursor.moveToNext());
+        }
+    }
 </code>
 <br>
 <p>This shows how I demonstrated login page for intents, and using putExtra to transfer text.</p>
