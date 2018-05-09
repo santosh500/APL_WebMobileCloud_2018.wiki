@@ -124,7 +124,5 @@ public void searchDatabase(int number)
 <p><b>SpeechToText Documentation: </b>I referred to TextToSpeech/SpeechToText. <a href="https://developer.android.com/reference/android/speech/RecognizerIntent">https://developer.android.com/reference/android/speech/RecognizerIntent</a></p>
 <p><b>Android SQLite Documentation: </b>I referred to Android SQLite Documentation on the website.<a href="https://developer.android.com/reference/android/database/sqlite/package-summary">https://developer.android.com/reference/android/database/sqlite/package-summary</a></p>
 <p><b>Android Lecture 5 and 6 Source Code for </b> I reused code and concepts from the Lecture 5 (SQLite) and Lecture 6 (Speech/Text) source code that was provided for the In-Class and Use case.</p>
-<p><b>XML and Design Integration for buttons and text input</b> Code derived for XML and View Design integration was from this video series. <a href="https://www.youtube.com/watch?v=oVlOXPKV-JU">https://www.youtube.com/watch?v=oVlOXPKV-JU</a></p>
-
 <br>
 
