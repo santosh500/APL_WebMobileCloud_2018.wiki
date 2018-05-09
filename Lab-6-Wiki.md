@@ -108,10 +108,10 @@ public void searchDatabase(int number)
 </code>
 <br>
 <h3>Deployment</h3>
-<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I used my own Android device to tst and implement my project since the Android emulator doesn't have certain features such as voice and record features.I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
+<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I used my own Android device to test and implement my project since the Android emulator doesn't have certain features such as voice and record features.I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
 <br>
 <h3>Limitations</h3>
-<li>The Google/Android speech API has a lot of limitations in terms of TextToSpeech. From a grammatical and pronounciation perspective it is signficantly limited in comparison to other voice interaction products such as Amazon Alexa or Apple Siri.</li>
+<li>The Google/Android speech API has a lot of limitations in terms of TextToSpeech. From a grammatical and pronunciation perspective it is significantly limited in comparison to other voice interaction products such as Amazon Alexa or Apple Siri.</li>
 <li>Hard to implement relative layouts.</li>
 <br>
 <h3>Links</h3>
