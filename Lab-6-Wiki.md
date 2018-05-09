@@ -85,7 +85,7 @@ public void update(int id, String name, String category){
 
 </code>
 <br>
-<p>This shows how the application searches for the proper definition in the database for corresponding word. It passes in a parameter, which i called as "number" in the function.</p>
+<p>This shows how the application searches for the proper definition in the database for corresponding course. It passes in a parameter, which i called as "number" in the function to speak back the definition using TextToSpeech.</p>
 <code>
 public void searchDatabase(int number)
     {
@@ -107,28 +107,17 @@ public void searchDatabase(int number)
     }
 </code>
 <br>
-<p>This shows how I demonstrated login page for intents, and using putExtra to transfer text.</p>
-<code>
-Intent loginPage = new Intent(RegisterPage.this, Login.class);
-        loginPage.putExtra("username",username.getText().toString());
-        loginPage.putExtra("password",password.getText().toString());
-        loginPage.putExtra("firstname",firstName.getText().toString());
-        loginPage.putExtra("lastname",lastName.getText().toString());
-        startActivity(loginPage);
-</code>
-
-<br>
 <h3>Deployment</h3>
-<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
+<p>I wrote my code in Android Studio. I then imported my libraries and set my layouts. I used my own Android device to tst and implement my project since the Android emulator doesn't have certain features such as voice and record features.I then deployed my code in GitHub. Android Studio is where I did most of my execution for Android development in this Lab.</p>
 <br>
 <h3>Limitations</h3>
-<li>Utilizing Android Studio was a tedious process. Also the SDK would throw errors because of inconsistencies across versions.</li>
-<li>Understanding layouts was hard.</li>
+<li>The Google/Android speech API has a lot of limitations in terms of TextToSpeech. From a grammatical and pronounciation perspective it is signficantly limited in comparison to other voice interaction products such as Amazon Alexa or Apple Siri.</li>
+<li>Hard to implement relative layouts.</li>
 <br>
 <h3>Links</h3>
 <ul>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab4/Documentation/img">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab6/Source">Source Code</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab6/Documentation/img">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
