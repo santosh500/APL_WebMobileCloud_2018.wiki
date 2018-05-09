@@ -117,7 +117,7 @@ public void searchDatabase(int number)
 <h3>Links</h3>
 <ul>
 <li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab6/Source">Source Code</a></li>
-<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab6/Documentation/img">Documentation</a></li>
+<li><a href="https://github.com/santosh500/APL_WebMobileCloud_2018/tree/master/Lab6/Documentation">Documentation</a></li>
 </ul>
 <br>
 <h3>References</h3>
