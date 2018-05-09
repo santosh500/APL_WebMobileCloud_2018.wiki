@@ -4,17 +4,14 @@
 <p>by Paul Charles</p>
 <br>
 <h3>Objective</h3>
-<p>Learn Android Basics as well as Google Auth 2.0 Sign In.</p>
+<p>Learn Advanced Android features including TextToSpeech/SpeechToText and SQLite.</p>
 <br>
 <h3>Features</h3>
 <ul>
-<li>Sign-In Feature</li>
-<li>Manual Sign-Up Feature</li>
-<li>Google Sign-In/Sign-Out Feature</li>
-<li>Index Page</li>
-<li>Home Page</li>
-<li>Settings Page</li>
-<li>Help Page<</li>
+<li>Interactive Course dictionary application</li>
+<li>Application has four courses: Python, Deep Learning, 
+<li>Speech interaction functionality using Speech to text</li>
+<li>Store definition in SQLite database</li>
 </ul>
 <br>
 <h3>Configuration</h3>
