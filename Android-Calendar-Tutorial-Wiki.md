@@ -1,4 +1,4 @@
-<h1>Mobile ICP7 Wiki</h1>
+<h1>Android Calendar Tutorial  Wiki</h1>
 <hr>
 <h3>Author</h3>
 <p>by Paul Charles</p>
