@@ -1,4 +1,4 @@
-<h1>Lab 2</h1>
+<h1>Web Dev Project 2  Wiki</h1>
 <hr>
 <h3>Author</h3>
 <p>by Paul Charles</p>
