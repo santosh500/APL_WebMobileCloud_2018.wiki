@@ -1,4 +1,4 @@
-<h1>IC7 Wiki</h1>
+<h1>MongoDB Tutorial Wiki</h1>
 <hr>
 <h3>Author</h3>
 <p>by Paul Charles</p>
